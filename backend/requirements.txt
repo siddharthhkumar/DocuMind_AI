@@ -1,0 +1,50 @@
+# Core dependencies
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Google AI (Gemini 2.5 Flash)
+google-genai==1.10.0
+
+# HuggingFace Embeddings
+sentence-transformers==3.3.1
+transformers==4.47.1
+torch==2.5.1
+huggingface-hub==0.26.5
+
+# Vector Database
+chromadb==0.5.23
+
+# Document Processing
+pymupdf==1.25.1
+python-docx==1.1.2
+langchain-text-splitters==0.3.2
+
+# HTTP & Async
+httpx==0.28.1
+aiofiles==24.1.0
+
+# Logging & Monitoring
+structlog==24.4.0
+rich==13.9.4
+
+# CORS & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.2.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+
+# Dev utilities
+python-dotenv==1.0.1
